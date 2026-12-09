@@ -1,5 +1,23 @@
 [
  {
+  "title": "Exam Calendar",
+  "url": "https://nta.ac.in/Download/Notice/ExamcalendarRevised.pdf",
+  "source": "NTA",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
+  "url": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+  "source": "NTA",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "17 Dec 2026 NOTICE REGARDING ADVT. NO. D-2/E-1/2024, ASSISTANT ARCHITECT, S-06/01 (PUBLIC WORKS DEPARTMENT UTTAR PRADESH)(SCREENING) EXAM-2024",
+  "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagktt06NhTTxwrCJQ8FYSe0e",
+  "source": "UPPSC",
+  "date": "2026-12-09"
+ },
+ {
   "title": "Result Status of Online Main Examination for CRP-SPL-XVI",
   "url": "http://ibpsreg.ibps.in/crpspxvimy26/rstfa_dece26/login.php?appid=1bd91b91e0149ce2829532bed6e2e499",
   "source": "IBPS",
@@ -1180,23 +1198,5 @@
   "url": "https://indianrailways.gov.in/admin/cms/downloadCmsDoc?path=/opt/mount/IndianRailways/uploadedFile/179325354395527OCT2026-1.pdf",
   "source": "Railways",
   "date": "2026-10-29"
- },
- {
-  "title": "IBPS Advertisement",
-  "url": "https://www.ibps.in/wp-content/uploads/Advertisement-for-Server-Administrator-Programming-Assistant-and-Assistant-Oct._Nov.-2026.pdf",
-  "source": "IBPS",
-  "date": "2026-10-29"
- },
- {
-  "title": "Apply Online for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis",
-  "url": "https://ibpsreg.ibps.in/ibpsafeb26/",
-  "source": "IBPS",
-  "date": "2026-10-29"
- },
- {
-  "title": "28 Nov 2026 LIST OF PROVISIONALLY SELECTED CANDIDATES IN ADVT. NO. A-5/E-1/2025, ASST. TEACHER TRAINED GRADUATE (M./F.) EXAM 2025, MATH",
-  "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagnfpuRH59X6AccoBLogdbR7",
-  "source": "UPPSC",
-  "date": "2026-10-28"
  }
 ]
